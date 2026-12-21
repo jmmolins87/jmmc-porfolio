@@ -2,13 +2,14 @@
 import { defineConfig } from 'astro/config';
 import path from 'node:path';
 
+
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import vercel from '@astrojs/vercel';
 
 export default defineConfig({
-  site: 'https://jmmc.vercel.app',
+  site: 'https://www.jmmcdevsign.com',
   output: 'server',
   adapter: vercel(),
   integrations: [
